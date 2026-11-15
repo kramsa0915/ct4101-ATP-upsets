@@ -11,11 +11,11 @@ When a top-20 player plays someone ranked at least 20 places below them, can the
 https://www.kaggle.com/datasets/dissfya/atp-tennis-2000-2023daily-pull
 
 The CSV isn't included in the repo. 
-Download it from the link above and save it in the `data` folder as `atp_tennis.csv`.
+Download it from the link above, make a `data` folder, and save it there as `atp_tennis.csv`.
 
 ## Files
 - `data/` - where the CSV goes
-- `notebooks/1_data_exploration.ipynb` - data audit, the preprocessing and the baseline model
+- `notebooks/1_data_exploration.ipynb` - data audit, preprocessing, baseline, model comparison, and error analysis
 - `requirements.txt` - packages used
 
 
@@ -33,4 +33,4 @@ Then open `notebooks/1_data_exploration.ipynb` and click Kernel > Restart Kernel
 
 
 ## Assistance
-I used Claude during my work for Milestone 2 to understand what the milestone required, set up my environment, and check that I met each requirement. I mainly relied on CT4101 lecture slides from Weeks 1 to 3 to write and structure the code. I also used the official pandas and scikit-learn docs linked in the slides as resources for writing the code. I verified all my work by running everything myself and checking all the outputs.
+I used Claude during my work for Milestones 2 and 3 to understand what each milestone required, set up my environment, and check that I met each requirement. Claude also suggested some model settings, which I checked against the Week 6 and 7 slides. I mainly relied on CT4101 lecture slides from Weeks 1 to 7 to write and structure the code. I also used the official pandas and scikit-learn docs linked in the slides as resources for writing the code. I verified all my work by running everything myself and checking all the outputs.
